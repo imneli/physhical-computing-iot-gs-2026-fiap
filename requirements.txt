@@ -1,0 +1,13 @@
+# Orbital Guardian — Vision Engine
+# Global Solution FIAP 2026
+# Testado com Python 3.10+
+
+# Visão Computacional
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Pose corporal (MediaPipe)
+mediapipe>=0.10.0
+
+# Utilitários (já incluídos na stdlib — listados para clareza)
+# argparse, dataclasses, collections, math, sys, os, time, pathlib, warnings
